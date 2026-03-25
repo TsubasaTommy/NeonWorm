@@ -1,0 +1,20 @@
+[package]
+name = "neonworm"
+version = "0.1.0"
+edition = "2021"
+description = "Ultra-low-load audio visualizer for macOS Apple Silicon"
+
+[dependencies]
+cpal = "0.15"
+wgpu = "23"
+winit = "0.30"
+pollster = "0.4"
+crossbeam-channel = "0.5"
+arc-swap = "1"
+ringbuf = "0.4"
+bytemuck = { version = "1", features = ["derive"] }
+log = "0.4"
+env_logger = "0.11"
+toml = "0.8"
+serde = { version = "1", features = ["derive"] }
+dirs = "6"
